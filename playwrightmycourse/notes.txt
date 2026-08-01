@@ -1,0 +1,14 @@
+If id is present
+css -> tagname#id (or) #id
+
+If class attribute is present
+css -> tagname.class (or) .class
+
+Write css based on any attribute
+css -> [attribute='value']
+
+write css when traversing from parent to child
+css -> parenttagname >> childtagname
+
+if needs to write the locator based on text
+text=''
